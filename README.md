@@ -8,10 +8,6 @@
 
 - 👯 I’m looking to collaborate on [The Creative Platform](https://github.com/creativeplatform) <img src="https://komarev.com/ghpvc/?username=g2entgroup&label=Our%20%E2%9D%A4%20Count&color=e50068&style=flat" alt="g2entgroup" />
 
-- 🤔 I’m looking for help with React frontend, Typescript, GraphQL, Solidty, C++
-
-- 💬 Ask me about how to claim a POAP from me 🏅
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://twitter.com/sirgawainnft" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg" alt="g2entgroup" height="30" width="40" /></a>
